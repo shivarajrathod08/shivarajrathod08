@@ -38,6 +38,7 @@ Open to Software Engineering & Backend Internship Opportunities.
 ![Spring Security](https://img.shields.io/badge/Spring_Security-1E293B?style=for-the-badge&logo=springsecurity&logoColor=6DB33F)
 ![Hibernate](https://img.shields.io/badge/Hibernate-1E293B?style=for-the-badge&logo=hibernate&logoColor=BCAE79)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-1E293B?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539)
+![Gemini API](https://img.shields.io/badge/Gemini_API-1E293B?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 
 ### Frontend
 
