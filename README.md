@@ -4,7 +4,7 @@ Backend Developer | Software Engineer Intern | AI Engineering Enthusiast
 
 Computer Science undergraduate at Indian Institute of Information Technology (IIIT), Nagpur (B.Tech, 2027), focused on backend engineering with Java and Spring Boot. I design modular backend architectures, develop secure REST APIs, optimize relational databases, and integrate LLM capabilities into practical applications.
 
-[LinkedIn](https://www.linkedin.com/in/rathlavathshivaraj/) · [GitHub](https://github.com/shivarajrathod08) · [rathlavathshivaraj@gmail.com](mailto:rathlavathshivaraj@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rathlavathshivaraj/) · [GitHub](https://github.com/shivarajrathod08) · [LeetCode](https://leetcode.com/u/Shivaraj_08/) · [rathlavathshivaraj@gmail.com](mailto:rathlavathshivaraj@gmail.com)
 
 Open to Software Engineering & Backend Internship Opportunities.
 
@@ -108,3 +108,4 @@ Bachelor of Technology — Computer Science and Engineering *(August 2023 – Ju
 - **Email:** [rathlavathshivaraj@gmail.com](mailto:rathlavathshivaraj@gmail.com)
 - **LinkedIn:** [linkedin.com/in/rathlavathshivaraj](https://www.linkedin.com/in/rathlavathshivaraj/)
 - **GitHub:** [github.com/shivarajrathod08](https://github.com/shivarajrathod08)
+- **LeetCode:** [leetcode.com/u/Shivaraj_08](https://leetcode.com/u/Shivaraj_08/)
