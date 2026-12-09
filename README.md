@@ -98,7 +98,7 @@ Bachelor of Technology — Computer Science and Engineering *(August 2023 – Ju
 
 ## GitHub Statistics
 
-![Rathlavath Shivaraj GitHub statistics card](https://github-readme-stats-fast.vercel.app/api?username=shivarajrathod08&show_icons=true&theme=transparent&hide_border=true&hide_rank=true)
+![Rathlavath Shivaraj GitHub statistics card](https://github-readme-stats-fast.vercel.app/api?username=shivarajrathod08&show_icons=true&theme=transparent&hide_border=true&hide_rank=true&hide=issues,contribs)
 ![Rathlavath Shivaraj top programming languages card](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=shivarajrathod08&layout=compact&theme=transparent&hide_border=true&hide=c%2B%2B)
 
 ---
