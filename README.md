@@ -10,17 +10,6 @@ Open to Software Engineering & Backend Internship Opportunities.
 
 ---
 
-## Currently Working On
-
-- Building scalable backend services and full-stack applications with Java, Spring Boot, and relational databases.
-- Exploring Spring AI and developing LLM-integrated backend services.
-- Improving system design, PostgreSQL/MySQL query optimization, and modular API architecture.
-- Refining containerized deployment workflows using Docker and cloud platforms.
-
-**Open to:** Software Engineering Intern | Backend Developer Intern | SDE Intern opportunities.
-
----
-
 ## Technical Skills
 
 ### Languages
@@ -36,8 +25,11 @@ Open to Software Engineering & Backend Internship Opportunities.
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1E293B?style=for-the-badge&logo=springboot&logoColor=6DB33F)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-1E293B?style=for-the-badge&logo=springsecurity&logoColor=6DB33F)
-![Hibernate](https://img.shields.io/badge/Hibernate-1E293B?style=for-the-badge&logo=hibernate&logoColor=BCAE79)
+![JWT](https://img.shields.io/badge/JWT-1E293B?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-1E293B?style=for-the-badge&logo=spring&logoColor=6DB33F)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-1E293B?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539)
+![Hibernate / JPA](https://img.shields.io/badge/Hibernate_%2F_JPA-1E293B?style=for-the-badge&logo=hibernate&logoColor=BCAE79)
+![Spring AI](https://img.shields.io/badge/Spring_AI-1E293B?style=for-the-badge&logo=spring&logoColor=6DB33F)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-1E293B?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 
 ### Frontend
@@ -49,16 +41,21 @@ Open to Software Engineering & Backend Internship Opportunities.
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Flyway](https://img.shields.io/badge/Flyway-1E293B?style=for-the-badge&logo=flyway&logoColor=CC0200)
+![Relational Schema Design](https://img.shields.io/badge/Relational_Schema_Design-1E293B?style=for-the-badge)
+![Query Optimization](https://img.shields.io/badge/Query_Optimization-1E293B?style=for-the-badge)
 
 ### Cloud & Developer Tools
 
-![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![AWS](https://img.shields.io/badge/AWS-1E293B?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Render](https://img.shields.io/badge/Render-1E293B?style=for-the-badge&logo=render&logoColor=46E3B7)
+![Linux](https://img.shields.io/badge/Linux-1E293B?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white)
-![Render](https://img.shields.io/badge/Render-1E293B?style=for-the-badge&logo=render&logoColor=46E3B7)
-![Postman](https://img.shields.io/badge/Postman-1E293B?style=for-the-badge&logo=postman&logoColor=FF6C37)
 ![Maven](https://img.shields.io/badge/Maven-1E293B?style=for-the-badge&logo=apachemaven&logoColor=C71A36)
+![Postman](https://img.shields.io/badge/Postman-1E293B?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![OpenAPI / Swagger](https://img.shields.io/badge/OpenAPI_%2F_Swagger-1E293B?style=for-the-badge&logo=swagger&logoColor=85EA2D)
 
 ---
 
